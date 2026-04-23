@@ -1,6 +1,6 @@
 # Immich Machine Learning - Hailo-8 NPU Backend
 
-This service acts as a drop-in replacement native Machine Learning backend for Immich, completely offloading heavy Facial Recognition and Smart Search (CLIP) inference to the blazing fast Hailo-8 (or Hailo-8L) NPU PCIe accelerator.
+This service acts as a drop-in replacement native Machine Learning backend for [Immich](https://github.com/immich-app/immich), completely offloading heavy Facial Recognition and Smart Search (CLIP) inference to the blazing fast Hailo-8 (or Hailo-8L) NPU PCIe accelerator.
 
 Designed on and highly recommended for **Raspberry Pi 5 with a Hailo-8 Pi Hat**.
 
