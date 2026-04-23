@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# Hailo logs & temporary artifacts
+*.log
+hailort.log
+nohup.out
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# User generated models (these should not be committed due to size and licensing)
+models/*.hef
+models/*.zip
+*.onnx
+
+# Local test images
+test*.jpg
+*.png
